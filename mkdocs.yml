@@ -1,0 +1,89 @@
+site_name: Курс лекций
+site_description: Курс лекций о VPN для ознакомления с технологиями
+site_author: Rendo_M
+
+theme:
+  name: material
+  language: ru
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Тёмная тема
+    - scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Светлая тема
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+plugins:
+  - search:
+      lang: ru
+
+# Навигация - последовательность лекций
+nav:
+  - Главная: index.md
+  - Лекции:
+    - Модуль 1: 
+      - Лекция 1: lectures/lect1.md
+    - Модуль 2:       
+      - Лекция 1: lectures/lect2-1.md
+      - Лекция 2: lectures/lect2-2.md
+      - Лекция 3: lectures/lect2-3.md
+    - Модуль 3:       
+      - Лекция 1: lectures/lect3-1.md
+      - Лекция 2: lectures/lect3-2.md
+      - Лекция 3: lectures/lect3-3.md
+    - Модуль 4:       
+      - Лекция 1: lectures/lect4-1.md
+      - Лекция 2: lectures/lect4-2.md
+      - Лекция 3: lectures/lect4-3.md
+      - Лекция 4: lectures/lect4-4.md
+      - Лекция 5: lectures/lect4-5.md
+    - Модуль 5:       
+      - Лекция 1: lectures/lect5-1.md
+      - Лекция 2: lectures/lect5-2.md
+      - Лекция 3: lectures/lect5-3.md
+    - Модуль 6:       
+      - Лекция 1: lectures/lect6-1.md
+      - Лекция 2: lectures/lect6-2.md
+      - Лекция 3: lectures/lect6-3.md
+      - Лекция 4: lectures/lect6-4.md
+    - Модуль 7:       
+      - Лекция 1: lectures/lect7-1.md
+      - Лекция 2: lectures/lect7-2.md
+      - Лекция 3: lectures/lect7-3.md
+    - Модуль 8:       
+      - Лекция 1: lectures/lect9-1.md
+      - Лекция 2: lectures/lect9-2.md
+    - Практика:       
+      - Часть 1: lectures/practice1.md
+      - Часть 2: lectures/practice2.md
+      - Часть 3: lectures/practice3.md
+      - Часть 4: lectures/practice4.md
+    - Эпилог: lectures/epilogue.md       
+
+markdown_extensions:
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.superfences
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - admonition
+  - pymdownx.details
+  - pymdownx.tabbed:
+      alternate_style: true
+  - tables
+  - attr_list
+  - md_in_html
